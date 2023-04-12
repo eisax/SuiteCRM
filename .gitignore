@@ -74,7 +74,6 @@ Desktop.ini
 *.suo
 *.phpproj
 # Microsoft Visual Studio Code
-.vscode
 # Disytel
 lang_cmp.php
 .kdev4/
@@ -123,6 +122,5 @@ codeception.yml
 
 # Ignore dotenv files so they don't get commited to git.
 # Only .env.dist should be committed.
-.env
-.env.test
 .env.dev
+config.bat
